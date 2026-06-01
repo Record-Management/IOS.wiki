@@ -91,6 +91,3 @@ func login(socialType type: SocialType, accessToken token: String) async throws 
 * **유연한 테스트 인프라 연동**: App Store 심사(TestFlight 환경) 및 시뮬레이터/QA/Dev 환경 등을 런타임에 자동 식별해 최적의 서버 URL로 분기 작동하도록 고도화된 스위칭 시스템을 구현했습니다.
 
 ---
-
-## 5. 이력서 요약 문항 (Resume Highlight)
-> **[보안 & 인증]** 카카오 및 애플 소셜 로그인 기능을 연동하고, Swift Actor 기반의 스레드 세이프(Thread-Safe)한 Keychain 토큰 관리 파이프라인을 구축하여 모바일 인증 세션 보안과 데이터 일관성을 대폭 강화함.
